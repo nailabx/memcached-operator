@@ -6,6 +6,8 @@ cliVersion: 4.9.0
 domain: memcached.nailabx.com
 layout:
 - go.kubebuilder.io/v4
+plugins:
+  autoupdate.kubebuilder.io/v1-alpha: {}
 projectName: memcached-operator
 repo: github.com/nailabx/k8s-cluster/memcached-operator
 resources:
